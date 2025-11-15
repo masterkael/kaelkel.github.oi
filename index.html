@@ -1,0 +1,109 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Taylor Swift Cute Page 🎤✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Quicksand:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fff0f6;
+    --accent:#ffb6c1;
+    --accent2:#ff69b4;
+    --text:#3b2b38;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Quicksand', sans-serif;
+    background:linear-gradient(135deg,var(--bg),#ffe4f1);
+    min-height:100vh;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    padding:1rem;
+    color:var(--text);
+  }
+  .container{
+    background:rgba(255,255,255,0.95);
+    border-radius:18px;
+    box-shadow:0 12px 36px rgba(255,105,180,0.2);
+    width:100%;
+    max-width:420px;
+    padding:1.5rem;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  h1{
+    font-family:'Sacramento', cursive;
+    font-size:2rem;
+    margin-bottom:0.5rem;
+    color:#d63384;
+  }
+  p.lead{
+    margin-bottom:1rem;
+    font-size:1rem;
+    color:#6b5663;
+  }
+  .photo{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    margin:0 auto 1rem;
+    display:grid;
+    place-items:center;
+    font-size:2.6rem;
+    color:white;
+    box-shadow:0 10px 30px rgba(255,105,180,0.2);
+  }
+  button{
+    background:linear-gradient(180deg,var(--accent),var(--accent2));
+    border:none;
+    padding:0.8rem 1rem;
+    border-radius:12px;
+    color:white;
+    font-weight:700;
+    font-size:1rem;
+    cursor:pointer;
+    margin-top:0.6rem;
+    width:100%;
+  }
+  .lyrics{
+    margin-top:1rem;
+    font-style:italic;
+    color:#d63384;
+    font-size:0.95rem;
+  }
+  @media (max-width:420px){
+    h1{font-size:1.7rem;}
+    .photo{width:120px;height:120px;font-size:2.2rem;}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Taylor Swift Vibes 💖</h1>
+  <div class="photo">🎤</div>
+  <p class="lead">A tiny cute phone-friendly page with Taylor Swift style ✨. Press the button to see a sweet lyric!</p>
+  <button id="lyricBtn">Show Lyric</button>
+  <div class="lyrics" id="lyricsArea">...</div>
+</div>
+<script>
+  const lyrics = [
+    "You belong with me 💕",
+    "Shake it off! 🎶",
+    "Love story, baby just say yes ❤️",
+    "All too well... 😢",
+    "Blank space, baby 🖤"
+  ];
+  const btn = document.getElementById('lyricBtn');
+  const area = document.getElementById('lyricsArea');
+  btn.addEventListener('click', ()=>{
+    const randomLyric = lyrics[Math.floor(Math.random()*lyrics.length)];
+    area.textContent = randomLyric;
+  });
+</script>
+</body>
+</html>
